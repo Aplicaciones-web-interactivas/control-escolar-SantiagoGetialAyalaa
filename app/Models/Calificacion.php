@@ -6,7 +6,6 @@ use Illuminate\Database\Eloquent\Model;
 
 class Calificacion extends Model
 {
-
     protected $table = 'calificaciones';
 
     protected $fillable = [
@@ -15,4 +14,9 @@ class Calificacion extends Model
         'observaciones'
     ];
 
+    // 🔥 RELACIÓN QUE TE FALTABA
+    public function inscripcion()
+    {
+        return $this->belongsTo(Inscripcion::class, 'inscripcion_id');
+    }
 }

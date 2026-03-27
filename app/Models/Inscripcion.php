@@ -6,7 +6,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class Inscripcion extends Model
 {
-
+    // 🔥 ESTE ES EL CAMBIO CLAVE
     protected $table = 'inscripciones';
 
     protected $fillable = [
@@ -15,4 +15,13 @@ class Inscripcion extends Model
         'fecha_inscripcion'
     ];
 
+    public function grupo()
+    {
+        return $this->belongsTo(Grupo::class, 'grupo_id');
+    }
+
+    public function usuario()
+    {
+        return $this->belongsTo(Usuario::class, 'usuario_id');
+    }
 }
