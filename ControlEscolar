@@ -1,0 +1,11 @@
+#!/bin/bash
+
+cd "$(dirname "$0")"
+
+echo "Iniciando ControlEscolar..."
+
+./frankenphp php-server -r public/ &
+
+sleep 2
+
+open http://localhost

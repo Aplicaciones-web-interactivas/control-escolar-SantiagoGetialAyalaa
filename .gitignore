@@ -1,0 +1,74 @@
+# 📁 Archivos del sistema
+
+*.log
+.DS_Store
+Thumbs.db
+
+# 📁 Entorno Laravel
+
+.env
+.env.backup
+.env.production
+
+# 📁 Configuración IDEs
+
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+
+# 📁 PHP / Laravel cache
+
+.phpactor.json
+.phpunit.result.cache
+/.phpunit.cache
+
+# 📁 Dependencias (NO subir)
+
+vendor/
+node_modules/
+
+# 📁 Builds
+
+/public/build
+/public/hot
+
+# 📁 Storage (archivos generados)
+
+public/storage
+/storage/*.key
+/storage/pail
+
+# 📁 Base de datos
+
+*.sqlite
+
+# 📁 Archivos de autenticación
+
+auth.json
+
+# 📁 Homestead
+
+Homestead.json
+Homestead.yaml
+
+# 🔥 IMPORTANTE (LO QUE TE ROMPIÓ EL PUSH)
+
+frankenphp
+*.exe
+*.bin
+*.app
+*.dmg
+
+# 🔥 Archivos grandes (seguridad extra)
+
+*.zip
+*.tar
+*.gz
+*.rar
+
+# 🔥 Logs y temporales
+
+*.tmp
+*.swp
